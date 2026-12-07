@@ -53,14 +53,14 @@ curl http://localhost:3000/ping
 
 ## Structure du projet
 .
-├── src/
-│   └── index.ts       # Point d'entrée de l'application
-├── eslint.config.mjs        
-├── package-lock.json         
-├── package.json       # Configuration du projet et dépendances
-├── tsconfig.json      # Configuration TypeScript
-├──.env                # Variables d'environnement (à créer)
-└── README.md          # Documentation du projet
+├── src/  
+│   └── index.ts       # Point d'entrée de l'application  
+├── eslint.config.mjs          
+├── package-lock.json           
+├── package.json       # Configuration du projet et dépendances  
+├── tsconfig.json      # Configuration TypeScript  
+├──.env                # Variables d'environnement (à créer)  
+└── README.md          # Documentation du projet  
 
 ## Licence
 [MIT](LICENSE)
