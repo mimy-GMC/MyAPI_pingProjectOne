@@ -51,8 +51,7 @@ yarn run dev
 - Toute autre requête recevra une réponse vide avec un code d'état 404.
 curl http://localhost:3000/ping
 
-## Structure du projet
-.
+## Structure du projet  
 ├── src/  
 │   └── index.ts       # Point d'entrée de l'application  
 ├── eslint.config.mjs          
