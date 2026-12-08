@@ -12,7 +12,7 @@ Ce projet est une API simple développée en TypeScript qui retourne les headers
 ## Installation
 1. Clonez ce dépôt :
 git clone https://github.com/mimy-GMC/myAPI_pingProject.git  
-cd myAPI_pingProject
+cd MyAPI_pingProject
 
 2. Installez les dépendances (TypeScript, express, node, npm, nodemon, dotenv) :  
 npm install  
