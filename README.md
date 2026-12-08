@@ -15,9 +15,9 @@ git clone https://github.com/mimy-GMC/myAPI_pingProject.git
 cd myAPI_pingProject
 
 2. Installez les dépendances (TypeScript, express, node, npm, nodemon, dotenv) :  
-npm install
-ou
-yarn install
+npm install  
+ou  
+yarn install  
 
 ## Configuration
 
@@ -30,20 +30,20 @@ PING_LISTEN_PORT=3000
 ## Développement
 
 Pour démarrer le serveur en mode développement avec redémarrage automatique :  
-npm run dev, yarn dev
-ou
-npm start
+npm run dev, yarn dev  
+ou  
+npm start  
 
 ## Compilation et exécution
 
 1. Compilez le code TypeScript :  
-npx tsc
+npx tsc  
  
 2. Exécutez le serveur :  
 il lance l'application en mode développement avec redémarrage automatique  
-npm run dev
-ou
-yarn run dev
+npm run dev  
+ou  
+yarn run dev  
 
 ## Utilisation
 
