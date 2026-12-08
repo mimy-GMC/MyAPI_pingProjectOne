@@ -10,37 +10,37 @@ Ce projet est une API simple développée en TypeScript qui retourne les headers
  -> TypeScript  
 
 ## Installation
-1. Clonez ce dépôt
-git clone https://github.com/mimy-GMC/myAPI_pingProject.git
+1. Clonez ce dépôt :
+git clone https://github.com/mimy-GMC/myAPI_pingProject.git  
 cd myAPI_pingProject
 
-2. Installez les dépendances (TypeScript, express, node, npm, nodemon, dotenv) :
+2. Installez les dépendances (TypeScript, express, node, npm, nodemon, dotenv) :  
 npm install
 ou
 yarn install
 
 ## Configuration
 
-L'API utilise une variable d'environnement pour configurer le port d'écoute:
+L'API utilise une variable d'environnement pour configurer le port d'écoute:  
 **PING_LISTEN_PORT:** Port sur lequel le serveur écoute (par défaut: 8080)
 
-Vous pouvez définir cette variable dans un fichier .env à la racine du projet:
+Vous pouvez définir cette variable dans un fichier .env à la racine du projet:  
 PING_LISTEN_PORT=3000
 
 ## Développement
 
-Pour démarrer le serveur en mode développement avec redémarrage automatique :
+Pour démarrer le serveur en mode développement avec redémarrage automatique :  
 npm run dev, yarn dev
 ou
 npm start
 
 ## Compilation et exécution
 
-1. Compilez le code TypeScript :
+1. Compilez le code TypeScript :  
 npx tsc
  
-2. Exécutez le serveur :
-il lance l'application en mode développement avec redémarrage automatique
+2. Exécutez le serveur :  
+il lance l'application en mode développement avec redémarrage automatique  
 npm run dev
 ou
 yarn run dev
