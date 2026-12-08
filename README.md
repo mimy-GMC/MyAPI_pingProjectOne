@@ -3,11 +3,11 @@
 Ce projet est une API simple développée en TypeScript qui retourne les headers de la requête au format JSON lorsqu'une requête HTTP GET est envoyée sur "/ping". Pour toutes les autres routes, une réponse vide avec un code 404 est renvoyée.
 
 ## Préréquis
- -> Node.js (v18.19.1)
- -> npm (9.2.0)
- -> express
- -> nodemon
- -> TypeScript
+ -> Node.js (v18.19.1)  
+ -> npm (9.2.0)  
+ -> express  
+ -> nodemon  
+ -> TypeScript  
 
 ## Installation
 1. Clonez ce dépôt
